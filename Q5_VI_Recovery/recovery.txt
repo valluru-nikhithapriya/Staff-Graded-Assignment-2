@@ -1,0 +1,2 @@
+This file demonstrates VI editor recovery.
+Linux Administration Assignment.

@@ -1,0 +1,3 @@
+ERROR: Disk space low
+ERROR: Network failure
+Total Errors: 2
